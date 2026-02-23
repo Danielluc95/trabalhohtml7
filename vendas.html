@@ -1,0 +1,231 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/padrao.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <header class="fxw">
+        <section class="s1 bg2 col-xl-9">
+            <section class="fxw col-xl-12 user xl-centralizar">
+                <div class="col-xl-1">
+                    <a href="#fotouser"><img class="col-xl-7 fotouser" src="imagem/perfil.png"></a>
+                </div>
+                <div class="col-xl-1 nomeuser">
+                    <h1 class="c5 negrito"> BRASIL</h1>
+                </div>
+                <div class="col-xl-1">
+                    <img class="col-xl-4 deslogar" src="imagem/icons8-porta-aberta-48.png">
+                </div>
+            </section>
+            <section class="fxw cabecalho">
+                <section class="alterarpedido col-xl-2 fxw xl-centralizar">
+                    <div class="col-xl-4">
+                        <h2 class="negrito">Modificar</h2>
+                    </div>
+                    <div class="col-xl-4">
+                        <h2 class="negrito">Deletar</h2>
+                    </div>
+                    <div class="col-xl-4">
+                        <h2 class="negrito">Imagem</h2>
+                    </div>
+                </section>
+                <section class="produtos fxw xl-centralizar col-xl-10">
+                    <div class="col-xl-2">
+                        <h2 class="negrito">SENHA</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">CLIENTE</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">ITENS</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">PAGAMENTO </h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">STATUS</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">TOTAL</h2>
+                    </div>
+                </section>
+            </section>
+            <section class="fxw pedido">
+                <section class="alterarpedido col-xl-2 fxw xl-centralizar">
+                    <div class="col-xl-4">
+                        <a href="#editar"><img class="col-xl-4" src="imagem/icon_editar.png"></a>
+                    </div>
+                    <div class="col-xl-4">
+                        <a href="#deletar"><img class="col-xl-4" src="imagem/icons8-excluir-100.png"></a>
+                    </div>
+                    <div class="col-xl-4">
+                        <a href="#imagem"><img class="col-xl-4" src="imagem/icon_imagem.png"></a>
+                    </div>
+                </section>
+                <section class="produtos fxw xl-centralizar col-xl-10">
+                    <div class="col-xl-2">
+                        <h2>01</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>RONALDO</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>10 CAMISETA</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>PIX</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>FINALIZADO</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>R$ 2.000,00</h2>
+                    </div>
+                </section>
+            </section>
+        </section>
+        <section class="s2 bg8 col-xl-2 xl-centralizar filtro">
+            <h1 class="negrito">Pesquisar</h1>
+            <input class="psearch" type="search">
+            <input class="pesquisar bg9 c1 xl-semborda" type="submit" value="Pesquisar">
+            <h1 class="negrito titulofiltrar">Filtrar</h1>
+            <h2>Forma de Pagamento</h2>
+            <select>
+                <option>Selecione</option>
+                <option>Dinheiro</option>
+                <option>PIX</option>
+                <option>Cartão de Crédito</option>
+                <option>Cartão de Débito</option>
+            </select>
+            <h2>Status da Venda</h2>
+            <select>
+                <option>Selecione</option>
+                <option>Em aberto</option>
+                <option>Concluída</option>
+                <option>Cancelada</option>
+            </select>
+            <h2>Valor</h2>
+            <select>
+                <option>Selecione</option>
+                <option>R$10,00 à R$100,00</option>
+                <option>R$101,00 à R$300,00</option>
+                <option>R$301,00 à R$1.000,00</option>
+            </select>
+            <input class="filtrar bg9 c1 xl-semborda" type="submit" value="Filtrar">
+        </section>
+        <section class="s3 bg9 col-xl-1 xl-centralizar">
+            <div class="cadastro"><a href="#cadastrar"><img src="imagem/icon_add.png"></a></div>
+            <div class="especial"><a href="fornecedor.html"><img src="imagem/icon_fornecedor.png"></div></a>
+            <div><a href="vendas.html"><img src="imagem/icon_carrinho.png"></div></a>
+            
+            <div><a href="index.html"><img src="imagem/icon_recibo.png"></div></a>
+            <div><a href="clientes.html"><img src="imagem/icon_users.png"></div></a>
+            <div><a href="contatos.html"><img src="imagem/icon_contatos.png"></div></a>
+            <div><a href="foto.html"> <img src="imagem/icon_imagem.png"></a> </div>
+        </section>
+    </header>
+
+     <!-- aqui começa os arquivos 3D-->
+            <section id="editar" class="editar xl-centralizar">
+                <h6 class="titulo">Codigo do pedido</h6>
+                <input type="number">
+                <h6>Cliente</h6>
+                <input type="text">
+                <h6>Forma de pagamento</h6>
+                <select>
+                    <option>Dinheiro</option>
+                    <option>PIX</option>
+                    <option>Cartão de Crédito</option>
+                    <option>Cartão de Débito</option>
+                </select>
+                <h6>Descrição da venda</h6>
+                <textarea></textarea>
+                <h6>Status da Venda</h6>
+                <select>
+                    <option>Em aberto</option>
+                    <option>Concluída</option>
+                    <option>Cancelada</option>
+                </select>
+                <h6>Valor Final</h6>
+                <input type="number">
+                <input class="negrito" type="submit" value="EDITAR">
+                <a href="#"><button class="negrito">CANCELAR</button></a>
+            </section>
+
+            <section id="deletar" class="deletar xl-centralizar">
+                <h6 class="titulo">Codigo do pedido</h6>
+                <input type="number" readonly>
+                <h6>Cliente</h6>
+                <input type="text" readonly>
+                <h6>Forma de pagamento</h6>
+                <select disabled>
+                    <option>Dinheiro</option>
+                    <option>PIX</option>
+                    <option>Cartão de Crédito</option>
+                    <option>Cartão de Débito</option>
+                </select>
+                <h6>Descrição da venda</h6>
+                <textarea readonly></textarea>
+                <h6>Status da Venda</h6>
+                <select disabled>
+                    <option>Em aberto</option>
+                    <option>Concluída</option>
+                    <option>Cancelada</option>
+                </select>
+                <h6>Valor Final</h6>
+                <input type="number" readonly>
+                <input class="negrito" type="submit" value="EXCLUIR DEFINITIVAMENTE">
+                <a href="#"><button class="negrito">CANCELAR</button></a>
+            </section>
+
+            <section id="cadastrar" class="cadastrar xl-centralizar">
+                <h6 class="titulo">Codigo do pedido</h6>
+                <input type="number">
+                <h6>Cliente</h6>
+                <input type="text">
+                <h6>Forma de pagamento</h6>
+                <select>
+                    <option>Dinheiro</option>
+                    <option>PIX</option>
+                    <option>Cartão de Crédito</option>
+                    <option>Cartão de Débito</option>
+                </select>
+                <h6>Descrição da venda</h6>
+                <textarea></textarea>
+                <h6>Status do Pedido</h6>
+                <select>
+                    <option>Em preparo</option>
+                    <option>Entregue</option>
+                </select>
+                <h6>Valor</h6>
+                <input type="number">
+                <input class="negrito" type="submit" value="REGISTRAR VENDA">
+                <a href="#"><button class="negrito">CANCELAR</button></a>
+            </section>
+
+            <section id="imagem" class="imagem xl-centralizar">
+                <form>
+                    <h6>Adicionar Comprovante e/ou NF</h6>
+                    <input type="text" placeholder="Chave da NF-e">
+                    <input class="file" type="file">
+                    <input class="negrito" type="submit" value="SALVAR">
+                </form>
+                <a href="#"><button>CANCELAR</button></a>
+            </section>
+
+            <section id="fotouser" class="usu xl-centralizar">
+                <form>
+                    <h6>Usuário</h6>
+                    <input type="text" readonly placeholder="Tainá">
+                    <h6>Senha</h6>
+                    <input type="password">
+                    <h6>Confirmar Senha</h6>
+                    <input type="password">
+                    <h6>Modificar foto</h6>
+                    <input type="file">
+                    <input class="negrito" type="submit" value="ATUALIZAR">
+                </form>
+                <a href="#"><button>CANCELAR</button></a>
+            </section>
+        <!-- aqui termina os arquivos 3D-->
+</html>

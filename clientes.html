@@ -1,0 +1,201 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="css/reset.css">
+        <link rel="stylesheet" href="css/padrao.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <header class="fxw">
+        <section class="s1 bg2 col-xl-9">
+            <section class="fxw col-xl-12 user xl-centralizar">
+                <div class="col-xl-1">
+                    <a href="#fotouser"><img class="col-xl-7 fotouser" src="imagem/perfil.png"></a>
+                </div>
+                <div class="col-xl-1 nomeuser">
+                    <h1 class="c5 negrito"> BRASIL</h1>
+                </div>
+                <div class="col-xl-1">
+                    <img class="col-xl-4 deslogar" src="imagem/icons8-porta-aberta-48.png">
+                </div>
+            </section>
+            <section class="fxw cabecalho">
+                <section class="alterarpedido col-xl-2 fxw xl-centralizar">
+                    <div class="col-xl-4">
+                        <h2 class="negrito">Modificar</h2>
+                    </div>
+                    <div class="col-xl-4">
+                        <h2 class="negrito">Deletar</h2>
+                    </div>
+                    <div class="col-xl-4">
+                        <h2 class="negrito">Imagem</h2>
+                    </div>
+                </section>
+                <section class="produtos fxw xl-centralizar col-xl-10">
+                    <div class="col-xl-2">
+                        <h2 class="negrito">SELEÇOES</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">CAMPEONATO</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">CLASSIFICAÇÃO</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">JOGOS </h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">PONTUAÇÃO</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2 class="negrito">TITULOS</h2>
+                    </div>
+                </section>
+            </section>
+            <section class="fxw pedido">
+                <section class="alterarpedido col-xl-2 fxw xl-centralizar">
+                    <div class="col-xl-4">
+                        <a href="#editar"><img class="col-xl-4" src="imagem/icon_editar.png"></a>
+                    </div>
+                    <div class="col-xl-4">
+                        <a href="#deletar"><img class="col-xl-4" src="imagem/icons8-excluir-100.png"></a>
+                    </div>
+                    <div class="col-xl-4">
+                        <a href="#imagem"><img class="col-xl-4" src="imagem/icon_imagem.png"></a>
+                    </div>
+                </section>
+                <section class="produtos fxw xl-centralizar col-xl-10">
+                    <div class="col-xl-2">
+                        <h2>Brasil</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>Copa do Mundo</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>3º Lugar</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>10</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>22</h2>
+                    </div>
+                    <div class="col-xl-2">
+                        <h2>5</h2>
+                    </div>
+                </section>
+            </section>
+        </section>
+        <section class="s2 bg8 col-xl-2 xl-centralizar filtro">
+            <h1 class="negrito">Pesquisar</h1>
+            <input class="psearch" type="search">
+            <input class="pesquisar bg9 c1 xl-semborda" type="submit" value="Pesquisar">
+            <h1 class="negrito titulofiltrar">Filtrar</h1>
+            <h2>Status do Cliente</h2>
+            <select>
+                <option>Selecione</option>
+                <option>Disponivel</option>
+                <option>Bloqueado</option>
+            </select>
+            <h2>Qtd. Pedidos</h2>
+            <select>
+                <option>Selecione</option>
+                <option>1 à 10</option>
+                <option>11 à 30</option>
+                <option>31 à 100</option>
+            </select>
+            <input class="filtrar bg9 c1 xl-semborda" type="submit" value="Filtrar">
+        </section>
+        <section class="s3 bg9 col-xl-1 xl-centralizar">
+            <div class="cadastro"><a href="#cadastrar"><img src="imagem/icon_add.png"></a></div>
+            <div class="especial"><a href="fornecedor.html"><img src="imagem/icon_fornecedor.png"></div></a>
+            <div><a href="vendas.html"><img src="imagem/icon_carrinho.png"></div></a>
+            
+            <div><a href="index.html"><img src="imagem/icon_recibo.png"></div></a>
+            <div><a href="clientes.html"><img src="imagem/icon_users.png"></div></a>
+            <div><a href="contatos.html"><img src="imagem/icon_contatos.png"></div></a>
+            <div><a href="foto.html"> <img src="imagem/icon_imagem.png"></a> </div>
+        </section>
+    </header>
+
+     <!-- aqui começa os arquivos 3D-->
+            <section id="editar" class="editar_clientes xl-centralizar">
+                <h6 class="titulo">ID do Cliente</h6>
+                <input type="number">
+                <h6>Nome</h6>
+                <input type="text">
+                <h6>Telefone</h6>
+                <input type="text">
+                <h6>Endereço</h6>
+                <input type="text">
+                <h6>Status</h6>
+                <select>
+                    <option>Disponivel</option>
+                    <option>Bloqueado</option>
+                </select>
+                <input class="negrito" type="submit" value="EDITAR">
+                <a href="#"><button class="negrito">CANCELAR</button></a>
+            </section>
+
+            <section id="deletar" class="deletar_clientes xl-centralizar">
+                <h6 class="titulo">ID do Cliente</h6>
+                <input type="number" readonly>
+                <h6>Nome</h6>
+                <input type="text" readonly>
+                <h6>Telefone</h6>
+                <input type="text" readonly>
+                <h6>Endereço</h6>
+                <input type="text" readonly>
+                <h6>Status</h6>
+                <select disabled>
+                    <option>Disponivel</option>
+                    <option>Bloqueado</option>
+                </select>
+                <input class="negrito" type="submit" value="EXCLUIR DEFINITIVAMENTE">
+                <a href="#"><button class="negrito">CANCELAR</button></a>
+            </section>
+
+            <section id="cadastrar" class="cadastrar xl-centralizar">
+                <h6 class="titulo">ID do Cliente</h6>
+                <input type="number">
+                <h6>Nome</h6>
+                <input type="text">
+                <h6>Telefone</h6>
+                <input type="text">
+                <h6>Endereço</h6>
+                <input type="text">
+                <h6>Status</h6>
+                <select>
+                    <option>Disponivel</option>
+                    <option>Bloqueado</option>
+                </select>
+                <h6>Foto</h6>
+                <input type="file">
+                <input class="negrito" type="submit" value="SALVAR">
+                <a href="#"><button class="negrito">CANCELAR</button></a>
+            </section>
+
+            <section id="imagem" class="imagem xl-centralizar">
+                <form>
+                    <h6>Alterar imagem do prato</h6>
+                    <input type="text" placeholder="Nome do prato">
+                    <input class="file" type="file">
+                    <input class="negrito" type="submit" value="SALVAR IMAGEM">
+                </form>
+                <a href="#"><button>CANCELAR</button></a>
+            </section>
+
+            <section id="fotouser" class="usu xl-centralizar">
+                <form>
+                    <h6>Usuário</h6>
+                    <input type="text" readonly placeholder="Tainá">
+                    <h6>Senha</h6>
+                    <input type="password">
+                    <h6>Confirmar Senha</h6>
+                    <input type="password">
+                    <h6>Modificar foto</h6>
+                    <input type="file">
+                    <input class="negrito" type="submit" value="ATUALIZAR">
+                </form>
+                <a href="#"><button>CANCELAR</button></a>
+            </section>
+        <!-- aqui termina os arquivos 3D-->
+</html>

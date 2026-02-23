@@ -1,0 +1,900 @@
+a{
+    text-decoration: none;
+} 
+
+* h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+ /* padrão de computador*/
+@media (max-width: 4000px)  {
+
+    .cabecalho{
+        margin-top: 20px;
+    }
+
+    .produtos div{
+        border: solid 1px black;
+        padding: 10px;
+    }
+
+    .alterarpedido div{
+        border: solid 1px black;
+        padding: 10px;
+    }
+
+    .alterarpedido select{
+        font-size: 0.9em;
+    }
+
+    .s1{
+        height: 950px;
+    }
+
+    .s1 .fotouser{
+        margin-top: 15px;
+    }
+
+    .s1 .deslogar{
+        margin-top: 35px;
+        margin-left: -130px;
+    }
+
+    .s1 h1{
+        margin-top: 45px;
+        margin-left: -80px;
+        font-size: 1.3em;
+    }
+
+    .s1 .titulo{
+        font-size: 1.6em;
+    }
+
+    .s3 img{
+        width: 50px;
+        height: 50px;
+        margin-top: 40x;
+        margin-bottom: 40px;
+    }
+
+    .s3 .especial{
+        margin-top: 130px;
+    }
+
+    .s3 .cadastro{
+        margin-top: 25px;
+    }
+
+    .editar{
+        background-color: rgba(0, 0, 0, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 460px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .editar input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        border: none;
+    }
+
+    .editar select{
+        background-color: white;
+    }
+
+    .editar textarea{
+        background-color: white;
+    }
+
+    .editar input[type="submit"]{
+        margin-top: 10px;
+        background-color: rgb(237, 130, 22);
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editar button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editar h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .editar .titulo{
+        margin-top: 10px;
+    }
+
+    body:has(#editar:target) .editar{
+        display: block;
+    }
+
+    .editar_clientes{
+        background-color: rgba(0, 0, 0, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 390px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .editar_clientes input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        border: none;
+    }
+
+    .editar_clientes select{
+        background-color: white;
+    }
+
+    .editar_clientes textarea{
+        background-color: white;
+    }
+
+    .editar_clientes input[type="submit"]{
+        margin-top: 10px;
+        background-color: rgb(237, 130, 22);
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editar_clientes button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editar_clientes h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .editar_clientes .titulo{
+        margin-top: 15px;
+    }
+
+    body:has(#editar:target) .editar_clientes{
+        display: block;
+    }
+
+    .editar_fornecedor{
+        background-color: rgba(0, 0, 0, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 440px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .editar_fornecedor input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        border: none;
+    }
+
+    .editar_fornecedor select{
+        background-color: white;
+    }
+
+    .editar_fornecedor textarea{
+        background-color: white;
+    }
+
+    .editar_fornecedor input[type="submit"]{
+        margin-top: 10px;
+        background-color: rgb(237, 130, 22);
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editar_fornecedor button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editar_fornecedor h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .editar_fornecedor .titulo{
+        margin-top: 15px;
+    }
+
+    body:has(#editar:target) .editar_fornecedor{
+        display: block;
+    }
+
+    .deletar{
+        background-color: rgba(243, 14, 14, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 460px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .deletar input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        background-color: rgba(255, 255, 255, 0.438);
+        border: none;
+    }
+
+    .deletar input[type="submit"]{
+        margin-top: 10px;
+        background-color: red;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletar button{
+        background-color: black;
+        color: white;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletar h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .deletar .titulo{
+        margin-top: 10px;
+    }
+
+    body:has(#deletar:target) .deletar{
+        display: block;
+    }
+
+
+    .deletar_fornecedor{
+        background-color: rgba(243, 14, 14, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 450px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .deletar_fornecedor input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        background-color: rgba(255, 255, 255, 0.438);
+        border: none;
+    }
+
+    .deletar_fornecedor input[type="submit"]{
+        margin-top: 10px;
+        background-color: red;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletar_fornecedor button{
+        background-color: black;
+        color: white;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletar_fornecedor h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .deletar_fornecedor .titulo{
+        margin-top: 20px;
+    }
+
+    body:has(#deletar:target) .deletar_fornecedor{
+        display: block;
+    }
+
+
+    .deletar_clientes{
+        background-color: rgba(243, 14, 14, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 390px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .deletar_clientes input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        background-color: rgba(255, 255, 255, 0.438);
+        border: none;
+    }
+
+    .deletar_clientes input[type="submit"]{
+        margin-top: 10px;
+        background-color: red;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletar_clientes button{
+        background-color: black;
+        color: white;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletar_clientes h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .deletar_clientes .titulo{
+        margin-top: 15px;
+    }
+
+    body:has(#deletar:target) .deletar_clientes{
+        display: block;
+    }
+
+
+    .cadastrar{
+        background-color: rgba(18, 110, 67, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 460px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .cadastrar input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        border: none;
+    }
+
+    .cadastrar select{
+        background-color: white;
+    }
+
+    .cadastrar textarea{
+        background-color: white;
+    }
+
+    .cadastrar input[type="submit"]{
+        margin-top: 10px;
+        background-color: #E35802;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .cadastrar button{
+        background-color: black;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+        color: white;
+    }
+
+    .cadastrar h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .cadastrar .titulo{
+        margin-top: 10px;
+    }
+
+    body:has(#cadastrar:target) .cadastrar{
+        display: block;
+    }
+
+    .cadastrar_fornecedor{
+        background-color: rgba(18, 110, 67, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 460px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .cadastrar_fornecedor input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        border: none;
+    }
+
+    .cadastrar_fornecedor select{
+        background-color: white;
+    }
+
+    .cadastrar_fornecedor textarea{
+        background-color: white;
+    }
+
+    .cadastrar_fornecedor input[type="submit"]{
+        margin-top: 10px;
+        background-color: #E35802;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .cadastrar_fornecedor button{
+        background-color: black;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+        color: white;
+    }
+
+    .cadastrar_fornecedor h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .cadastrar_fornecedor .titulo{
+        margin-top: 20px;
+    }
+
+    body:has(#cadastrar:target) .cadastrar_fornecedor{
+        display: block;
+    }
+
+
+    .imagem{
+        background-color: rgba(18, 110, 67, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 220px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .imagem input, select, textarea, option{
+        color: black;
+        width: 80%;
+        height: 30px;
+        font-size: 1.1em;
+        border: none;
+        text-align: center;
+    }
+
+    .imagem .file{
+        margin-top: 15px;
+    }
+
+    .imagem input[type="submit"]{
+        margin-top: 10px;
+        background-color: #E35802;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .imagem button{
+        background-color: black;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+        color: white;
+    }
+
+    .imagem h6{
+        margin-top: 20px;
+        margin-bottom: 10px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+
+    body:has(#imagem:target) .imagem{
+        display: block;
+    }
+
+    .usu{
+        background-color: rgba(18, 110, 67, 0.329);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 420px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .usu input, select, textarea, option{
+        color: black;
+        width: 80%;
+        height: 30px;
+        font-size: 1.1em;
+        border: none;
+        text-align: center;
+    }
+
+    .usu input[type="submit"]{
+        margin-top: 10px;
+        background-color: #E35802;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .usu button{
+        background-color: black;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+        color: white;
+    }
+
+    .usu h6{
+        margin-top: 20px;
+        margin-bottom: 10px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+
+    body:has(#fotouser:target) .usu{
+        display: block;
+    }
+
+    .s2 h1{
+        margin-top: 45px;
+        margin-bottom: 10px;
+        font-size: 1.3em;
+    }
+
+    .s2 input[type="search"]{
+        width: 85%;
+        height: 28px;
+        margin-bottom: 10px;
+    }
+
+    .s2 .pesquisar{
+        padding: 10px 25px 10px 25px;
+        font-size: 1.1em;
+        box-shadow: 5px 5px 5px rgba(26, 25, 25, 0.507);
+    }
+
+    .s2 h2{
+        font-size: 1.1em;
+        margin-top: 15px;
+    }
+
+    .s2 select{
+        width: 85%;
+        margin-bottom: 10px;
+        margin-top: 5px;
+    }
+
+    .s2 .filtrar{
+        padding: 10px 47px 10px 47px;
+        font-size: 1.1em;
+        box-shadow: 5px 5px 5px rgba(26, 25, 25, 0.507);
+    }
+    
+    .s2 .titulofiltrar{
+        margin-top: 95px;
+    }
+
+    .filtro{
+        padding-top: 25px;
+    }
+
+    .fotosprato img{
+        height: 300px;
+    }
+
+    .fotosprato div{
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .fotosprato .icone1{
+        width: 9%;
+        height: 40px;
+    }
+
+    .fotosprato .icone2{
+        width: 9%;
+        height: 40px;
+        margin-left: 2%;
+    }
+
+    body{
+        background-color: black;
+    }
+
+    .especialfotos{
+        margin-top: 244px;
+    }
+
+    .s1fotos .fotouser{
+        margin-top: 15px;
+    }
+
+    .s1fotos .deslogar{
+        margin-top: 35px;
+        margin-left: -130px;
+    }
+
+    .s1fotos h1{
+        margin-top: 45px;
+        margin-left: -80px;
+        font-size: 1.3em;
+    }
+
+    .s1fotos .titulo{
+        font-size: 1.6em;
+    }
+
+    .editarfoto{
+        background-color: rgba(0, 0, 0, 0.651);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 120px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .editarfoto input, select, textarea, option{
+        color: white;
+        width: 80%;
+        font-size: 1.1em;
+        border: none;
+    }
+
+    .editarfoto button{
+        background-color: red;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .editarfoto h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .editarfoto .titulo{
+        margin-top: 10px;
+    }
+
+    body:has(#editar:target) .editarfoto{
+        display: block;
+    }
+
+    .deletarfoto{
+        background-color: rgba(243, 14, 14, 0.582);
+        position: fixed;
+        z-index: 2;
+        top: 265px;
+        left: 35%;
+        width: 400px;
+        height: 160px;
+        display: none;
+        border-radius: 25px;
+    }
+
+    .deletarfoto input, select, textarea, option{
+        color: black;
+        width: 80%;
+        font-size: 1.1em;
+        background-color: rgba(255, 255, 255, 0.685);
+        border: none;
+    }
+
+    .deletarfoto input[type="submit"]{
+        margin-top: 10px;
+        background-color: red;
+        border: none;
+        height: 30px;
+        color: white;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletarfoto button{
+        background-color: black;
+        color: white;
+        border: none;
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        font-size: 1.1em;
+        cursor: pointer;
+        border-radius: 25px;
+    }
+
+    .deletarfoto h6{
+        margin-top: 8px;
+        margin-bottom: 5px;
+        font-size: 1.1em;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    
+    .deletarfoto .titulo{
+        margin-top: 10px;
+    }
+
+    body:has(#deletar:target) .deletarfoto{
+        display: block;
+    }
+
+    .textcontatos{
+        height: 110px;
+    }
+    
+
+}
+ /* padrão de tablet*/
+@media (max-width: 768px) {
+
+
+}
+ /*padrão de celular*/
+@media (max-width: 576px) {
+    
+       
+}
